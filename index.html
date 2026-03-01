@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Доставка еды</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: Arial; text-align: center; background: #f4f4f4; }
+    .card { background: white; margin: 20px; padding: 20px; border-radius: 10px; display: inline-block; width: 250px; }
+    button { background: red; color: white; padding: 10px; border: none; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+
+<h1>Доставка еды</h1>
+
+<div class="card">
+  <h2>Шавурма</h2>
+  <p>Цена: 300 ₽</p>
+  <button onclick="order('Шавурма')">Заказать</button>
+</div>
+
+<div class="card">
+  <h2>Хот-Дог</h2>
+  <p>Цена: 200 ₽</p>
+  <button onclick="order('Хот-Дог')">Заказать</button>
+</div>
+
+<div class="card">
+  <h2>Бургер</h2>
+  <p>Цена: 350 ₽</p>
+  <button onclick="order('Бургер')">Заказать</button>
+</div>
+
+<script>
+function order(item) {
+  alert("Вы заказали: " + item);
+}
+</script>
+
+</body>
+</html>
